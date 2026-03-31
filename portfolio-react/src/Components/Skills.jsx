@@ -4,7 +4,7 @@ import { SiDotnet , SiHtml5, SiCss3, SiJavascript  } from "react-icons/si"
 
 const skillsData = [
   {
-    category: "Languages & Web",
+    category: "Languages & Frameworks",
     skills: [
       { name: "C#", icon: SiDotnet  },
       { name: "Python", icon: FaPython },
